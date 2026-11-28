@@ -17,7 +17,7 @@ Abrí **`index.html`** con tu navegador (doble clic). También podés servir la 
 - **Tecnologías:** `src/sections/skills.html`. Cada fila repite los elementos dos veces para el carrusel continuo; el segundo grupo está oculto para lectores de pantalla.
 - **Logo nuevo:** agregar el SVG a `js/logos.js` y usar `data-logo="nombre"` donde corresponda.
 - **Texto general, presentación, formación y contacto:** `src/index.template.html`.
-- **CV:** los botones abren una solicitud por correo porque todavía no se proporcionaron las URL públicas. Cuando tengas los enlaces de Drive, reemplazá los `mailto:` en `src/index.template.html` por las URL reales.
+- **CV:** enlaces directos a [CV Datos](https://drive.google.com/file/d/17eSRCQQytbzdnbi2AZzuZpRX7f6Y2cBY/view?usp=drivesdk) y [CV Análisis Funcional](https://drive.google.com/file/d/169zBFgnn3N0QyZ_TZ9BwXevVv66yMLNf/view?usp=drivesdk) en `src/index.template.html`. Para reemplazarlos, actualizá allí las URL y ejecutá `python scripts/build.py`.
 - **GitHub:** enlace al perfil en la navegación y en el pie de página (`src/index.template.html`). En SeCyT, el enlace al código y el de la demo están en `src/sections/projects.html`.
 
 ### Importante: generar el HTML final
