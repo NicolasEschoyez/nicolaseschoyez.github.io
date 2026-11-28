@@ -1,0 +1,52 @@
+/* ============================================================
+   skills.css → marquee de tecnologías
+   ============================================================ */
+
+.skills-section {
+  background: var(--bg-light);
+  overflow: hidden;
+  padding: 3.5rem 0;
+}
+
+.marquee-wrap { overflow: hidden; margin-bottom: .75rem; }
+
+.marquee-track {
+  display: flex;
+  gap: .75rem;
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
+.marquee-track.rev   { animation-direction: reverse; animation-duration: 34s; }
+.marquee-track.slow  { animation-duration: 38s; }
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  padding: .85rem 1rem;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: var(--r);
+  min-width: 100px;
+  cursor: default;
+  transition: box-shadow .2s, transform .2s;
+}
+.skill-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .09);
+  transform: translateY(-2px);
+}
+.skill-card svg  { width: 34px; height: 34px; }
+.skill-card span {
+  font-size: .72rem;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  white-space: nowrap;
+}

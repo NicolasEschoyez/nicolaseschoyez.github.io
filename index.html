@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <meta name="description" content="Portfolio de Nicolás Eschoyez, estudiante de Ingeniería en Sistemas en UTN San Francisco. Data Engineering y Análisis Funcional."/>
+  <title>Nicolás Eschoyez · Datos &amp; Análisis Funcional</title>
+  <meta name="theme-color" content="#000000"/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:locale" content="es_AR"/>
+  <meta property="og:title" content="Nicolás Eschoyez · Datos &amp; Análisis Funcional"/>
+  <meta property="og:description" content="Estudiante de Ingeniería en Sistemas de Información. Proyectos de análisis funcional, SQL, datos y desarrollo web."/>
+  <meta name="twitter:card" content="summary"/>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- Estilos modulares -->
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/skills.css"/>
+  <link rel="stylesheet" href="css/projects.css"/>
+  <link rel="stylesheet" href="css/about.css"/>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+<!-- ══════════════════════════════════════
+     NAV
+══════════════════════════════════════ -->
+<header class="site-header">
+<nav aria-label="Navegación principal">
+  <a href="#inicio" class="nav-logo" aria-label="Nicolás Eschoyez, volver al inicio">Nicolás Eschoyez</a>
+  <ul class="nav-links">
+    <li><a href="#inicio" class="active">Inicio</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#sobre-mi">Sobre mí</a></li>
+    <li><a href="#contacto">Contáctame</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="https://www.linkedin.com/in/nico-eschoyez/" target="_blank" rel="noopener noreferrer" class="nav-gh nav-linkedin">LinkedIn</a>
+    <a href="https://github.com/NicolasEschoyez" target="_blank" rel="noopener noreferrer" class="nav-gh nav-github" aria-label="Ver mi perfil de GitHub" title="GitHub">
+      <svg class="nav-github-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 .6A11.4 11.4 0 0 0 8.4 22.82c.57.1.78-.25.78-.55v-2.12c-3.17.69-3.84-1.35-3.84-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.74 2.67 1.24 3.32.95.1-.74.4-1.24.72-1.52-2.53-.29-5.2-1.26-5.2-5.64 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.12-3.04 0 0 .96-.31 3.14 1.18a10.9 10.9 0 0 1 5.72 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.58.24 2.75.12 3.04.73.8 1.18 1.83 1.18 3.08 0 4.39-2.68 5.34-5.22 5.63.41.36.77 1.07.77 2.16v3.2c0 .3.2.66.79.55A11.4 11.4 0 0 0 12 .6Z"/></svg>
+      <span class="nav-github-label">GitHub</span>
+    </a>
+    <a href="#contacto" class="nav-cta">Hablemos</a>
+  </div>
+</nav>
+</header>
+
+<main id="contenido">
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="inicio" aria-labelledby="titulo-principal">
+  <div class="hero-watermark">NICOLÁS</div>
+
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">👋 Hola, soy Nicolás Eschoyez</div>
+      <h1 class="hero-title" id="titulo-principal">
+        <span class="hero-title-main">Datos &amp;</span>
+        <span class="hero-title-detail">Análisis Funcional</span>
+      </h1>
+      <p class="hero-subtitle">
+        Busco una <strong style="color:#ccc">pasantía o puesto junior</strong> en datos
+        o análisis funcional. UTN San Francisco · Córdoba, Argentina.
+      </p>
+      <a href="#contacto" class="hero-btn">Hablemos</a>
+    </div>
+
+    <!-- Icon grid 4×3 — los SVGs los inyecta logos.js via data-logo -->
+    <div class="icon-grid" aria-hidden="true">
+      <div class="icon-cell"><span data-logo="python"></span></div>
+      <div class="icon-cell"><span data-logo="postgresql"></span></div>
+      <div class="icon-cell"><span data-logo="pandas"></span></div>
+      <div class="icon-cell"><span data-logo="numpy"></span></div>
+      <div class="icon-cell"><span data-logo="mysql"></span></div>
+      <div class="icon-cell"><span data-logo="github"></span></div>
+      <div class="icon-cell"><span data-logo="aws"></span></div>
+      <div class="icon-cell"><span data-logo="git"></span></div>
+      <div class="icon-cell"><span data-logo="javascript"></span></div>
+      <div class="icon-cell"><span data-logo="vscode"></span></div>
+      <div class="icon-cell"><span data-logo="linux"></span></div>
+      <div class="icon-cell"><span data-logo="jupyter"></span></div>
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <p class="hero-desc">
+      Estudiante de <strong>Ingeniería en Sistemas</strong> en UTN San Francisco.
+      Trabajo con Python, SQL y modelado de datos. Experiencia académica en
+      diseño relacional, ETL y análisis funcional.
+    </p>
+    <div class="stats-row">
+      <div class="stat-item">
+        <span class="stat-num">UTN</span>
+        <span class="stat-label">Ing. en Sistemas</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">IBM</span>
+        <span class="stat-label">Data Engineering</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">02</span>
+        <span class="stat-label">proyectos académicos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SKILLS — MARQUEE
+══════════════════════════════════════ -->
+<section class="skills-section" aria-labelledby="titulo-tecnologias">
+  <h2 class="section-eyebrow" id="titulo-tecnologias">Herramientas &amp; Tecnologías que manejo</h2>
+
+  <!-- Fila 1 → Lenguajes y datos -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <!-- SET A -->
+      <div class="skill-card"><span data-logo="python"></span><span>Python</span></div>
+      <div class="skill-card"><span data-logo="pandas"></span><span>pandas</span></div>
+      <div class="skill-card"><span data-logo="numpy"></span><span>NumPy</span></div>
+      <div class="skill-card"><span data-logo="postgresql"></span><span>PostgreSQL</span></div>
+      <div class="skill-card"><span data-logo="mysql"></span><span>MySQL</span></div>
+      <div class="skill-card"><span data-logo="sqlite"></span><span>SQLite</span></div>
+      <div class="skill-card"><span data-logo="javascript"></span><span>JavaScript</span></div>
+      <div class="skill-card"><span data-logo="html5"></span><span>HTML5</span></div>
+      <div class="skill-card"><span data-logo="css3"></span><span>CSS3</span></div>
+      <div class="skill-card"><span data-logo="bash"></span><span>Bash</span></div>
+      <div class="skill-card"><span data-logo="jupyter"></span><span>Jupyter</span></div>
+      <!-- SET B (duplicado para loop infinito) -->
+      <div class="skill-card" aria-hidden="true"><span data-logo="python"></span><span>Python</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="pandas"></span><span>pandas</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="numpy"></span><span>NumPy</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="postgresql"></span><span>PostgreSQL</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="mysql"></span><span>MySQL</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="sqlite"></span><span>SQLite</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="javascript"></span><span>JavaScript</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="html5"></span><span>HTML5</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="css3"></span><span>CSS3</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="bash"></span><span>Bash</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="jupyter"></span><span>Jupyter</span></div>
+    </div>
+  </div>
+
+  <!-- Fila 2 ← Herramientas y plataformas -->
+  <div class="marquee-wrap">
+    <div class="marquee-track rev">
+      <!-- SET A -->
+      <div class="skill-card"><span data-logo="git"></span><span>Git</span></div>
+      <div class="skill-card"><span data-logo="github"></span><span>GitHub</span></div>
+      <div class="skill-card"><span data-logo="aws"></span><span>AWS</span></div>
+      <div class="skill-card"><span data-logo="vscode"></span><span>VS Code</span></div>
+      <div class="skill-card"><span data-logo="linux"></span><span>Linux</span></div>
+      <div class="skill-card"><span data-logo="gcloud"></span><span>Google Cloud</span></div>
+      <div class="skill-card"><span data-logo="notion"></span><span>Notion</span></div>
+      <div class="skill-card"><span data-logo="trello"></span><span>Trello</span></div>
+      <div class="skill-card"><span data-logo="figma"></span><span>Figma</span></div>
+      <div class="skill-card"><span data-logo="excel"></span><span>Excel</span></div>
+      <div class="skill-card"><span data-logo="camunda"></span><span>Camunda</span></div>
+      <div class="skill-card"><span data-logo="staruml"></span><span>StarUML</span></div>
+      <!-- SET B -->
+      <div class="skill-card" aria-hidden="true"><span data-logo="git"></span><span>Git</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="github"></span><span>GitHub</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="aws"></span><span>AWS</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="vscode"></span><span>VS Code</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="linux"></span><span>Linux</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="gcloud"></span><span>Google Cloud</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="notion"></span><span>Notion</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="trello"></span><span>Trello</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="figma"></span><span>Figma</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="excel"></span><span>Excel</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="camunda"></span><span>Camunda</span></div>
+      <div class="skill-card" aria-hidden="true"><span data-logo="staruml"></span><span>StarUML</span></div>
+    </div>
+  </div>
+
+  <!-- Fila 3 → Metodologías (pills de texto) -->
+  <div class="marquee-wrap" style="margin-bottom:0">
+    <div class="marquee-track slow">
+      <div class="skill-card"><span>SQL Avanzado</span></div>
+      <div class="skill-card"><span>ETL</span></div>
+      <div class="skill-card"><span>Modelado relacional</span></div>
+      <div class="skill-card"><span>Normalización 3FN</span></div>
+      <div class="skill-card"><span>UML</span></div>
+      <div class="skill-card"><span>BPMN</span></div>
+      <div class="skill-card"><span>Casos de uso</span></div>
+      <div class="skill-card"><span>Análisis funcional</span></div>
+      <div class="skill-card"><span>Relevamiento de requisitos</span></div>
+      <div class="skill-card"><span>Reglas de negocio</span></div>
+      <div class="skill-card"><span>Metodologías ágiles</span></div>
+      <div class="skill-card"><span>Data Warehousing</span></div>
+      <!-- duplicado -->
+      <div class="skill-card" aria-hidden="true"><span>SQL Avanzado</span></div>
+      <div class="skill-card" aria-hidden="true"><span>ETL</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Modelado relacional</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Normalización 3FN</span></div>
+      <div class="skill-card" aria-hidden="true"><span>UML</span></div>
+      <div class="skill-card" aria-hidden="true"><span>BPMN</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Casos de uso</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Análisis funcional</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Relevamiento de requisitos</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Reglas de negocio</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Metodologías ágiles</span></div>
+      <div class="skill-card" aria-hidden="true"><span>Data Warehousing</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PROYECTOS
+══════════════════════════════════════ -->
+<section id="proyectos" aria-labelledby="titulo-proyectos">
+<div class="projects-heading">
+  <h2 class="section-h" id="titulo-proyectos"><span class="dim">Proyectos</span> <strong>Destacados</strong></h2>
+  <p class="section-sub">Trabajos académicos y de formación con entregables concretos en datos y análisis funcional.</p>
+</div>
+
+<div class="projects-bg">
+
+  <!-- PROYECTO 1: SeCyT -->
+  <div class="project-big-card reveal">
+    <div class="pcard-header">
+      <div class="pcard-left">
+        <div class="pcard-icon">📋</div>
+        <div>
+          <div class="pcard-label">Análisis Funcional · UTN</div>
+          <div class="pcard-name">SeCyT · Gestión I+D</div>
+        </div>
+      </div>
+      <div class="pcard-terminals">
+        <div class="terminal">
+          <div class="terminal-top"><span class="dot"></span>Entregado</div>
+          <div class="terminal-label">prototipo funcional</div>
+          <div class="terminal-val">3 perfiles / 8 RF</div>
+        </div>
+        <div class="terminal">
+          <div class="terminal-label">BPMN · UML</div>
+          <div class="terminal-val">Camunda</div>
+          <div class="terminal-badge">Demo académica</div>
+        </div>
+      </div>
+    </div>
+    <div class="pcard-body">
+      <div class="pcard-meta">
+        <span class="pcard-type-badge">ANÁLISIS FUNCIONAL / PROTOTIPO WEB</span>
+        <span class="pcard-period">Informe final de Análisis de Sistemas · UTN 2026</span>
+      </div>
+      <p class="pcard-desc">
+        En un proyecto integrador académico analicé la gestión de grupos y proyectos de investigación de SeCyT.
+        Realicé entrevistas, estudié el manejo de información en <strong>planillas y registros</strong>,
+        documenté requisitos y modelé los dos procesos seleccionados.
+      </p>
+      <div class="pcard-highlights">
+        <div class="hl-item"><div class="hl-icon">✓</div>Analicé registros distribuidos y documenté requisitos para registrar grupos, presentar proyectos y consultar integrantes</div>
+        <div class="hl-item"><div class="hl-icon">✓</div>Modelé ambos procesos con BPMN en Camunda; documenté casos de uso y diagramas UML de clases, comunicación y secuencia</div>
+        <div class="hl-item"><div class="hl-icon">✓</div>Relevamiento de requisitos mediante entrevistas con usuarios reales de la Secretaría</div>
+        <div class="hl-item"><div class="hl-icon">✓</div>Prototipo en HTML, CSS y JS con funciones diferenciadas para Secretaría, directores e investigadores</div>
+      </div>
+      <div class="pcard-tags">
+        <span class="ptag">BPMN</span>
+        <span class="ptag">UML</span>
+        <span class="ptag">Camunda</span>
+        <span class="ptag">StarUML</span>
+        <span class="ptag">JavaScript</span>
+        <span class="ptag">HTML / CSS</span>
+      </div>
+      <div class="pcard-footer">
+        <div class="pcard-url">
+          <span>Proyecto documentado en GitHub</span>
+          <a href="https://github.com/NicolasEschoyez/secyt-gestion-id" target="_blank" rel="noopener noreferrer">github.com/NicolasEschoyez/secyt-gestion-id</a>
+        </div>
+        <div class="pcard-actions">
+          <a href="https://nicolaseschoyez.github.io/secyt-gestion-id/"
+             target="_blank" rel="noopener noreferrer" class="btn-outlined">Ver demostración ↗</a>
+          <a href="https://github.com/NicolasEschoyez/secyt-gestion-id"
+             target="_blank" rel="noopener noreferrer" class="btn-outlined">Código en GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROYECTO 2: Cafetería DB -->
+  <div class="project-big-card reveal">
+    <div class="pcard-header pcard-header-2">
+      <div class="pcard-left">
+        <div class="pcard-icon">🗄️</div>
+        <div>
+          <div class="pcard-label">Ingeniería de Datos · IBM / Coursera</div>
+          <div class="pcard-name">Base de datos para cafetería</div>
+        </div>
+      </div>
+      <div class="pcard-terminals">
+        <div class="terminal">
+          <div class="terminal-top"><span class="dot"></span>Entregado</div>
+          <div class="terminal-label">esquema normalizado</div>
+          <div class="terminal-val">3FN · FK · PK</div>
+        </div>
+        <div class="terminal">
+          <div class="terminal-label">Formación IBM</div>
+          <div class="terminal-val">En curso</div>
+          <div class="terminal-badge">Coursera</div>
+        </div>
+      </div>
+    </div>
+    <div class="pcard-body">
+      <div class="pcard-meta">
+        <span class="pcard-type-badge">INGENIERÍA DE DATOS / MODELADO RELACIONAL</span>
+        <span class="pcard-period">Proyecto de formación · IBM / Coursera</span>
+      </div>
+      <p class="pcard-desc">
+        Proyecto del IBM Data Engineering Professional Certificate. Diseñé e implementé un esquema
+        relacional para <strong>vincular pedidos, productos e inventario</strong> de una cafetería,
+        con normalización a 3FN y consultas para reportes operativos.
+      </p>
+      <div class="pcard-highlights">
+        <div class="hl-item"><div class="hl-icon">✓</div>Diseñé el modelo entidad-relación de pedidos, productos e inventario con normalización a 3FN</div>
+        <div class="hl-item"><div class="hl-icon">✓</div>Implementé el esquema en PostgreSQL con claves primarias y foráneas para integridad referencial completa</div>
+        <div class="hl-item"><div class="hl-icon">✓</div>Operaciones CRUD completas sobre el esquema normalizado</div>
+        <div class="hl-item"><div class="hl-icon">✓</div>Consultas con JOIN y subconsultas para reportes operativos de ventas e inventario</div>
+      </div>
+      <div class="pcard-tags">
+        <span class="ptag">PostgreSQL</span>
+        <span class="ptag">SQL</span>
+        <span class="ptag">Modelado relacional</span>
+        <span class="ptag">CRUD</span>
+        <span class="ptag">3FN</span>
+      </div>
+      <div class="pcard-footer">
+        <div class="pcard-url">
+          <span>Certificación</span>
+          IBM Data Engineering Professional Certificate · Coursera
+        </div>
+        <div class="pcard-actions">
+          <a href="mailto:nico896@hotmail.com?subject=Consulta%20sobre%20proyecto%20de%20cafeter%C3%ADa" class="btn-outlined">Consultar proyecto ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /projects-bg -->
+</section><!-- /proyectos -->
+
+<!-- ══════════════════════════════════════
+     SOBRE MÍ
+══════════════════════════════════════ -->
+<section class="about-section" id="sobre-mi">
+  <div class="section-wrap">
+
+    <!-- Col izquierda: texto -->
+    <div>
+      <div class="about-eyebrow">Sobre mí</div>
+      <h2 class="about-title">Quién soy<br>y cómo trabajo</h2>
+      <div class="about-body">
+        <p>Estudio Ingeniería en Sistemas de Información en la UTN San Francisco.
+           En el proyecto integrador de SeCyT relevé necesidades mediante entrevistas,
+           documenté requisitos y modelé procesos para la gestión de grupos y proyectos
+           de investigación.</p>
+        <p>Trabajo con Python, SQL y modelado de datos, y tengo experiencia académica
+           en diseño de bases relacionales, integridad referencial y consultas para
+           reportes operativos.</p>
+        <p>Busco una pasantía o puesto junior en ingeniería de datos o análisis funcional
+           donde pueda aportar desde el primer día.</p>
+        <div class="about-facts">
+          <span style="font-size:.78rem;padding:.25rem .65rem;border:1px solid #333;border-radius:6px;color:#888">🌐 Español — Nativo</span>
+          <span style="font-size:.78rem;padding:.25rem .65rem;border:1px solid #333;border-radius:6px;color:#888">🌐 Inglés — Básico</span>
+          <span style="font-size:.78rem;padding:.25rem .65rem;border:1px solid #333;border-radius:6px;color:#888">📞 +54 3562 552421</span>
+        </div>
+      </div>
+      <div class="about-ctas">
+        <a href="https://www.linkedin.com/in/nico-eschoyez/" target="_blank" rel="noopener noreferrer" class="btn-white">LinkedIn</a>
+        <!-- Al publicar los CV en Drive, reemplazar cada mailto por su URL pública. -->
+        <a href="mailto:nico896@hotmail.com?subject=Solicitud%20de%20CV%20-%20Datos" class="btn-ghost-dark">Solicitar CV Datos ↗</a>
+        <a href="mailto:nico896@hotmail.com?subject=Solicitud%20de%20CV%20-%20An%C3%A1lisis%20Funcional" class="btn-ghost-dark">Solicitar CV Análisis Funcional ↗</a>
+      </div>
+    </div>
+
+    <!-- Col derecha: timeline -->
+    <div style="display:flex;flex-direction:column;gap:2.5rem">
+
+      <!-- Educación -->
+      <div>
+        <div class="tl-group-label">Educación &amp; Formación</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-period">En curso</div>
+            <div>
+              <div class="tl-title">Ingeniería en Sistemas de Información</div>
+              <div class="tl-org">UTN San Francisco</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-period">En curso</div>
+            <div>
+              <div class="tl-title">IBM Data Engineering Professional Certificate</div>
+              <div class="tl-org">IBM / Coursera</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-period">Jun 2026</div>
+            <div>
+              <div class="tl-title">Fundamentos de AWS Cloud · CLF-C02</div>
+              <div class="tl-org">DataCamp</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-period">2022</div>
+            <div>
+              <div class="tl-title">Técnico en Mantenimiento de Maquinaria Agrícola</div>
+              <div class="tl-org">IPEAyT N.º 242, Morteros</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experiencia -->
+      <div>
+        <div class="tl-group-label">Experiencia Laboral</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-period">Ene 2025<br>Ene 2026</div>
+            <div>
+              <div class="tl-title">Asistente de stock y repuestos</div>
+              <div class="tl-org">Automotores Marcos · Morteros</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-period">2024–2025</div>
+            <div>
+              <div class="tl-title">Atención al cliente y despacho</div>
+              <div class="tl-org">Novedades · Morteros</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /col derecha -->
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FILOSOFÍA
+══════════════════════════════════════ -->
+<section class="philosophy-section" aria-label="Filosofía de trabajo">
+  <div class="philo-box">
+    <div class="philo-inner reveal">
+      <div class="philo-code">
+        <span>datos &gt; suposiciones</span>
+        <span>modelo = claridad + rigor</span>
+        <span>consultar. analizar. iterar.</span>
+      </div>
+      <blockquote class="philo-quote">
+        "Entender cómo trabaja la persona que usa el sistema
+        es el primer paso para diseñarlo bien."
+      </blockquote>
+      <p class="philo-sub">Construyo desde las preguntas del usuario hacia los datos, no al revés.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACTO
+══════════════════════════════════════ -->
+<section class="contact-section" id="contacto" aria-labelledby="titulo-contacto">
+  <div class="cta-box">
+    <div class="cta-inner reveal">
+      <div class="cta-eyebrow">Contacto · Disponible</div>
+      <h2 class="cta-title" id="titulo-contacto">¿Tenés un proyecto o pasantía?<br>Hagámoslo realidad.</h2>
+      <p class="cta-sub">
+        Disponible para pasantías, trabajos de tiempo parcial en datos o
+        análisis funcional, o simplemente para conversar sobre alguno de mis proyectos.
+      </p>
+      <div class="cta-btns">
+        <a href="mailto:nico896@hotmail.com" class="btn-black">nico896@hotmail.com</a>
+        <a href="https://www.linkedin.com/in/nico-eschoyez/" target="_blank" rel="noopener noreferrer" class="btn-outlined-dark">LinkedIn</a>
+        <a href="tel:+543562552421" class="btn-outlined-dark">+54 3562 552421</a>
+      </div>
+      <p style="margin-top:1.5rem;font-size:.8rem;color:#bbb">San Francisco, Córdoba, Argentina</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-wrap">
+    <div>
+      <div class="footer-name">Nicolás Eschoyez</div>
+      <div class="footer-sub">Ingeniería en Sistemas · UTN San Francisco</div>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/nico-eschoyez/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/NicolasEschoyez" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="mailto:nico896@hotmail.com">nico896@hotmail.com</a>
+    </div>
+    <div class="footer-copy">© 2026 Nicolás Eschoyez</div>
+  </div>
+</footer>
+
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+
+<!-- Scripts -->
+<script src="js/logos.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

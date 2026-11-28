@@ -1,0 +1,230 @@
+/* ============================================================
+   about.css → sobre mí, filosofía, contacto, footer
+   ============================================================ */
+
+/* ── ABOUT ── */
+.about-section { background: var(--bg); }
+.about-section .section-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.about-eyebrow {
+  font-size: .7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--accent);
+  margin-bottom: .75rem;
+}
+.about-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -.03em;
+  color: #fff;
+  margin-bottom: 1.25rem;
+  line-height: 1.1;
+}
+.about-body p {
+  font-size: .9rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.about-ctas { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+
+.btn-white {
+  padding: .55rem 1.2rem;
+  background: #fff;
+  color: #000;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: .85rem;
+  transition: opacity .15s;
+}
+.btn-white:hover { opacity: .85; }
+
+.btn-ghost-dark {
+  padding: .55rem 1.2rem;
+  border: 1px solid #333;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: .85rem;
+  color: #888;
+  transition: border-color .15s, color .15s;
+}
+.btn-ghost-dark:hover { border-color: #666; color: #ccc; }
+
+/* ── TIMELINE ── */
+.timeline { display: flex; flex-direction: column; }
+
+.tl-group-label {
+  font-size: .68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.tl-item {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .06);
+}
+.tl-item:last-child { border-bottom: none; }
+
+.tl-period {
+  font-size: .72rem;
+  color: #555;
+  font-weight: 500;
+  padding-top: .15rem;
+  line-height: 1.4;
+}
+.tl-title  { font-size: .88rem; font-weight: 600; color: #ddd; margin-bottom: .15rem; }
+.tl-org    { font-size: .78rem; color: #666; }
+
+/* ── FILOSOFÍA ── */
+.philo-box {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding: 0 clamp(1.25rem, 5vw, 3rem) 5rem;
+}
+.philo-inner {
+  background: var(--bg-raised);
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-radius: var(--r-lg);
+  padding: 3.5rem;
+  text-align: center;
+}
+.philo-code {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  font-family: 'Space Grotesk', monospace;
+  font-size: .78rem;
+  color: #3a3a3a;
+  margin-bottom: 1.75rem;
+}
+.philo-quote {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: -.02em;
+  line-height: 1.4;
+  max-width: 55ch;
+  margin-inline: auto;
+  margin-bottom: 1rem;
+}
+.philo-sub { font-size: .9rem; color: #555; }
+
+/* ── CONTACTO ── */
+.cta-box {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding: 0 clamp(1.25rem, 5vw, 3rem) 5rem;
+}
+.cta-inner {
+  background: #fff;
+  border-radius: var(--r-lg);
+  padding: 3.5rem;
+  text-align: center;
+}
+.cta-eyebrow {
+  font-size: .7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: #999;
+  margin-bottom: .75rem;
+}
+.cta-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -.03em;
+  color: var(--text-dark);
+  margin-bottom: .75rem;
+  line-height: 1.2;
+}
+.cta-sub {
+  font-size: .9rem;
+  color: var(--text-muted-l);
+  max-width: 48ch;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+  line-height: 1.65;
+}
+.cta-btns { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+
+.btn-black {
+  padding: .7rem 1.75rem;
+  background: #000;
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: .9rem;
+  transition: opacity .15s;
+}
+.btn-black:hover { opacity: .82; }
+
+.btn-outlined-dark {
+  padding: .7rem 1.75rem;
+  border: 1.5px solid #ccc;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: .9rem;
+  color: #333;
+  transition: border-color .15s;
+}
+.btn-outlined-dark:hover { border-color: #666; }
+
+/* ── FOOTER ── */
+.footer-wrap {
+  max-width: 1180px;
+  margin-inline: auto;
+  border-top: 1px solid rgba(255, 255, 255, .06);
+  padding: 2rem clamp(1.25rem, 5vw, 3rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: .95rem;
+}
+.footer-sub { font-size: .78rem; color: #444; margin-top: .2rem; }
+.footer-links { display: flex; gap: 1.5rem; }
+.footer-links a { font-size: .82rem; color: #555; transition: color .15s; }
+.footer-links a:hover { color: #ccc; }
+.footer-copy { font-size: .78rem; color: #444; }
+
+/* responsive */
+@media (max-width: 860px) {
+  .about-section .section-wrap { grid-template-columns: 1fr; }
+}
+
+/* Accesibilidad: contraste y espacios en móvil. */
+.tl-period { color: #a3a3a3; }
+.tl-org { color: #a3a3a3; }
+.philo-code { color: #a3a3a3; }
+.philo-sub { color: #a3a3a3; }
+.footer-sub, .footer-copy { color: #999; }
+.footer-links a { color: #a3a3a3; }
+@media (max-width: 600px) {
+  .philo-inner, .cta-inner { padding: 2rem 1.35rem; }
+  .philo-code { gap: .9rem; }
+  .footer-links { flex-wrap: wrap; }
+  .tl-item { grid-template-columns: 74px 1fr; gap: .65rem; }
+}
